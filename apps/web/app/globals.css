@@ -1,0 +1,116 @@
+@import 'tailwindcss';
+
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#eef2f1, #0f1715);
+  --sheet: light-dark(#ffffff, #17211e);
+  --ink: light-dark(#13211d, #e8efec);
+  --soft: light-dark(#4d5f59, #a3b5af);
+  --rule: light-dark(#c9d4d0, #2f3e39);
+  --blue: light-dark(#2b3fbf, #9aa8ff);
+  --on-blue: light-dark(#ffffff, #0f1536);
+
+  /* Solid colours for squares, text colours for words. Text needs more contrast. */
+  --broken: light-dark(#c8281f, #ff8074);
+  --short: light-dark(#e0703a, #f7a072);
+  --over: light-dark(#7a4bc2, #b797f0);
+  --unclear: light-dark(#d39a17, #f0bf6a);
+  --waiting: light-dark(#5b7fd6, #8fabf0);
+  --kept: light-dark(#1f8a5b, #63c795);
+  --none: light-dark(#b4c1bc, #465650);
+  --broken-text: light-dark(#a31f17, #ff9a90);
+  --short-text: light-dark(#97430f, #f7a072);
+  --over-text: light-dark(#6438a8, #c4a9f5);
+  --unclear-text: light-dark(#7a4f00, #f0bf6a);
+  --waiting-text: light-dark(#2f4fa3, #a5bcf5);
+  --kept-text: light-dark(#14653f, #7fd6aa);
+  --none-text: var(--soft);
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-sheet: var(--sheet);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-rule: var(--rule);
+  --color-blue: var(--blue);
+  --color-on-blue: var(--on-blue);
+  --font-display: 'Bricolage Grotesque Variable', 'Trebuchet MS', sans-serif;
+  --font-sans: 'Public Sans Variable', 'Segoe UI', sans-serif;
+  --font-mono: 'Spline Sans Mono', Consolas, monospace;
+}
+
+@layer base {
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    line-height: 1.55;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    line-height: 1.1;
+    font-weight: 700;
+    text-wrap: balance;
+  }
+  button:not(:disabled),
+  label {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 2px;
+  }
+}
+
+@utility btn {
+  border: 1px solid var(--rule);
+  background: var(--sheet);
+  border-radius: 6px;
+  padding: 10px 16px;
+  font-weight: 600;
+  &:hover:not(:disabled) {
+    border-color: var(--ink);
+  }
+  &:disabled {
+    opacity: 0.55;
+  }
+}
+
+@utility btn-main {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: var(--on-blue);
+}
+
+@utility field {
+  width: 100%;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  background: var(--paper);
+  padding: 10px 12px;
+}
+
+@utility panel {
+  background: var(--sheet);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+}
+
+/* The only animation in the app: squares appear as chats are checked. */
+@keyframes land {
+  from {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+}
+.square {
+  animation: land 0.25s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .square {
+    animation: none;
+  }
+}

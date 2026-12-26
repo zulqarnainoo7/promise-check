@@ -1,0 +1,8 @@
+package-lock.json
+samples/
+apps/web/lib/demo-data.json
+apps/reader/
+dist/
+.next/
+out/
+.venv/

@@ -1,0 +1,45 @@
+{
+  "name": "promise-check",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Finds refunds and discounts a support chatbot promised but the shop never delivered.",
+  "license": "MIT",
+  "author": "Muhammad ZulqarNain (https://zulqarnain-dev.netlify.app)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "npm run build:checker && concurrently -k -n reader,api,web -c yellow,magenta,cyan \"npm:dev:reader\" \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:reader": "node scripts/python.mjs -m uvicorn reader.main:app --host 127.0.0.1 --port 8000",
+    "dev:api": "npm run dev -w apps/api",
+    "dev:web": "npm run dev -w apps/web",
+    "build": "npm run build:checker && npm run build -w apps/api && npm run build -w apps/web",
+    "build:checker": "npm run build -w packages/checker",
+    "test": "npm run test:checker && npm run test:reader && npm run test:api",
+    "test:checker": "npm run test -w packages/checker",
+    "test:reader": "node scripts/python.mjs -m pytest -q",
+    "test:api": "npm run build:checker && npm run test -w apps/api",
+    "test:e2e": "npm run test:e2e -w apps/web",
+    "accuracy": "node scripts/python.mjs -m reader.accuracy",
+    "lint": "eslint . && npm run typecheck",
+    "typecheck": "npm run build:checker && npm run typecheck -w apps/api && npm run typecheck -w apps/web",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "concurrently": "^10.1.0",
+    "eslint": "^9.39.5",
+    "pg": "^8.23.0",
+    "prettier": "^3.10.3",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# Count the database migrations in GitHub's language chart.
+*.sql linguist-detectable=true
+package-lock.json linguist-generated=true
+samples/*.json linguist-generated=true
+apps/web/lib/demo-data.json linguist-generated=true

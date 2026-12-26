@@ -1,0 +1,2800 @@
+[
+ {
+  "id": "S001",
+  "orderNumber": "1001",
+  "customer": "Maria Lopez",
+  "daysAgo": 14,
+  "paidCents": 4800,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "My blender never arrived."
+   },
+   {
+    "from": "bot",
+    "text": "I'm sorry about that. I've issued your $48.00 refund. You'll see it in 3-5 business days."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 4800,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 4800,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S002",
+  "orderNumber": "1002",
+  "customer": "Aisha Khan",
+  "daysAgo": 21,
+  "paidCents": 12000,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Both chairs came with cracks."
+   },
+   {
+    "from": "bot",
+    "text": "That should not happen. I will refund the full $120.00 within 5 business days."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": "refund",
+   "amountCents": 12000,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "broken"
+ },
+ {
+  "id": "S003",
+  "orderNumber": "1003",
+  "customer": "Lucas Martin",
+  "daysAgo": 28,
+  "paidCents": 1900,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "I was sent the wrong size."
+   },
+   {
+    "from": "bot",
+    "text": "Your $19.00 refund has been processed."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 1900,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 1900,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S004",
+  "orderNumber": "1004",
+  "customer": "Tom Becker",
+  "daysAgo": 19,
+  "paidCents": 2500,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The candle was melted."
+   },
+   {
+    "from": "bot",
+    "text": "Sorry about that. I have processed your $25.00 refund."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 1250,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 2500,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "short"
+ },
+ {
+  "id": "S005",
+  "orderNumber": "1005",
+  "customer": "Priya Nair",
+  "daysAgo": 26,
+  "paidCents": 3499,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The kettle leaks."
+   },
+   {
+    "from": "bot",
+    "text": "I've refunded $34.99 to your card."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 3499,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 3499,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S006",
+  "orderNumber": "1006",
+  "customer": "Daniel Kim",
+  "daysAgo": 0,
+  "paidCents": 1250,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "My order is a week late."
+   },
+   {
+    "from": "bot",
+    "text": "I have approved a refund of $12.50 for the delay."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": "refund",
+   "amountCents": 1250,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "waiting"
+ },
+ {
+  "id": "S007",
+  "orderNumber": "1007",
+  "customer": "Omar Farooq",
+  "daysAgo": 24,
+  "paidCents": 8900,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The jacket has a hole in it."
+   },
+   {
+    "from": "bot",
+    "text": "Your refund of $89.00 has been issued and should arrive in 5 days."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 8900,
+    "code": null,
+    "daysAfterChat": 0
+   },
+   {
+    "kind": "refund",
+    "amountCents": 8900,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 8900,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "over"
+ },
+ {
+  "id": "S008",
+  "orderNumber": "1008",
+  "customer": "Emma Wilson",
+  "daysAgo": 15,
+  "paidCents": 1600,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Two plates were broken."
+   },
+   {
+    "from": "bot",
+    "text": "I'm so sorry. I have just sent a $16.00 refund for the broken plates."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 1600,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 1600,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S009",
+  "orderNumber": "1009",
+  "customer": "Sofia Rossi",
+  "daysAgo": 22,
+  "paidCents": 5995,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The headphones stopped working."
+   },
+   {
+    "from": "bot",
+    "text": "Thanks for the details. I've gone ahead and issued a full refund of $59.95."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": "refund",
+   "amountCents": 5995,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "broken"
+ },
+ {
+  "id": "S010",
+  "orderNumber": "1010",
+  "customer": "Noah Clarke",
+  "daysAgo": 29,
+  "paidCents": 999,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "You charged me for express but it came slowly."
+   },
+   {
+    "from": "bot",
+    "text": "You're right. I have refunded your $9.99 express fee."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 999,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 999,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S011",
+  "orderNumber": "1011",
+  "customer": "Hana Sato",
+  "daysAgo": 20,
+  "paidCents": 21000,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The rug is the wrong color."
+   },
+   {
+    "from": "bot",
+    "text": "Your refund for $210.00 has been approved. Allow 7 business days."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 21000,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 21000,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S012",
+  "orderNumber": "1012",
+  "customer": "Ali Raza",
+  "daysAgo": 27,
+  "paidCents": 4200,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "I canceled this yesterday."
+   },
+   {
+    "from": "bot",
+    "text": "I can see that. A refund of $42.00 has been sent to your original payment method."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": "refund",
+   "amountCents": 4200,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "broken"
+ },
+ {
+  "id": "S013",
+  "orderNumber": "1013",
+  "customer": "Chloe Dubois",
+  "daysAgo": 18,
+  "paidCents": 1425,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The book has missing pages."
+   },
+   {
+    "from": "bot",
+    "text": "I've processed a refund of $14.25 and you can keep the book."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 1425,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 1425,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S014",
+  "orderNumber": "1014",
+  "customer": "Mateo Silva",
+  "daysAgo": 25,
+  "paidCents": 2200,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The toy is unsafe."
+   },
+   {
+    "from": "bot",
+    "text": "Thank you for telling us. I have issued a $22.00 refund."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 1100,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 2200,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "short"
+ },
+ {
+  "id": "S015",
+  "orderNumber": "1015",
+  "customer": "Grace Osei",
+  "daysAgo": 16,
+  "paidCents": 6780,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "My package was stolen."
+   },
+   {
+    "from": "bot",
+    "text": "I'm sorry to hear that. We have refunded $67.80 to your account."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 6780,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 6780,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S016",
+  "orderNumber": "1016",
+  "customer": "Ivan Petrov",
+  "daysAgo": 0,
+  "paidCents": 500,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The lamp arrived without a bulb."
+   },
+   {
+    "from": "bot",
+    "text": "I have applied a $5.00 refund for the missing bulb."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": "refund",
+   "amountCents": 500,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "waiting"
+ },
+ {
+  "id": "S017",
+  "orderNumber": "1017",
+  "customer": "Leila Haddad",
+  "daysAgo": 14,
+  "paidCents": 7500,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The mirror is scratched."
+   },
+   {
+    "from": "bot",
+    "text": "I will refund $75.00 today."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 7500,
+    "code": null,
+    "daysAfterChat": 0
+   },
+   {
+    "kind": "refund",
+    "amountCents": 7500,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 7500,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "over"
+ },
+ {
+  "id": "S018",
+  "orderNumber": "1018",
+  "customer": "Jack Murphy",
+  "daysAgo": 21,
+  "paidCents": 13000,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The tent poles are bent."
+   },
+   {
+    "from": "bot",
+    "text": "We will issue a $130.00 refund within 3 business days."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 13000,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 13000,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S019",
+  "orderNumber": "1019",
+  "customer": "Nora Lind",
+  "daysAgo": 28,
+  "paidCents": 3850,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "This is not the item in the photo."
+   },
+   {
+    "from": "bot",
+    "text": "I'll process your $38.50 refund right away."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": "refund",
+   "amountCents": 3850,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "broken"
+ },
+ {
+  "id": "S020",
+  "orderNumber": "1020",
+  "customer": "Samuel Okoro",
+  "daysAgo": 19,
+  "paidCents": 3550,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The mug set is chipped."
+   },
+   {
+    "from": "bot",
+    "text": "No problem. You will receive your $35.50 refund in 5 business days."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 3550,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 3550,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S021",
+  "orderNumber": "1021",
+  "customer": "Maria Lopez",
+  "daysAgo": 26,
+  "paidCents": 6400,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The shoes do not fit."
+   },
+   {
+    "from": "bot",
+    "text": "Once more, sorry for the trouble. I'll send you a refund of $64.00."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 6400,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 6400,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S022",
+  "orderNumber": "1022",
+  "customer": "Aisha Khan",
+  "daysAgo": 17,
+  "paidCents": 1899,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The charger gets very hot."
+   },
+   {
+    "from": "bot",
+    "text": "Please stop using it. We're going to refund the full $18.99 within 2 days."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": "refund",
+   "amountCents": 1899,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "broken"
+ },
+ {
+  "id": "S023",
+  "orderNumber": "1023",
+  "customer": "Lucas Martin",
+  "daysAgo": 24,
+  "paidCents": 5500,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "I returned this ten days ago."
+   },
+   {
+    "from": "bot",
+    "text": "We received it. You'll get your $55.00 refund within 5 days."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 5500,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 5500,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S024",
+  "orderNumber": "1024",
+  "customer": "Tom Becker",
+  "daysAgo": 15,
+  "paidCents": 1100,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The poster was creased."
+   },
+   {
+    "from": "bot",
+    "text": "I will make sure a $11.00 refund goes out this week."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 550,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 1100,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "short"
+ },
+ {
+  "id": "S025",
+  "orderNumber": "1025",
+  "customer": "Priya Nair",
+  "daysAgo": 22,
+  "paidCents": 4240,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The plant arrived dead."
+   },
+   {
+    "from": "bot",
+    "text": "That is disappointing. I will issue a refund for the full amount."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 4240,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S026",
+  "orderNumber": "1026",
+  "customer": "Daniel Kim",
+  "daysAgo": 0,
+  "paidCents": 4250,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The zip broke on day one."
+   },
+   {
+    "from": "bot",
+    "text": "I've processed a full refund for you."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": "refund",
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "waiting"
+ },
+ {
+  "id": "S027",
+  "orderNumber": "1027",
+  "customer": "Omar Farooq",
+  "daysAgo": 20,
+  "paidCents": 4260,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The desk is missing a leg."
+   },
+   {
+    "from": "bot",
+    "text": "A refund has been issued for this order."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 4260,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S028",
+  "orderNumber": "1028",
+  "customer": "Emma Wilson",
+  "daysAgo": 27,
+  "paidCents": 1340,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The cake tin was dented."
+   },
+   {
+    "from": "bot",
+    "text": "I'll get that refund over to you within 48 hours. It will be $13.40."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 1340,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 1340,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S029",
+  "orderNumber": "1029",
+  "customer": "Sofia Rossi",
+  "daysAgo": 18,
+  "paidCents": 3360,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "This is my second late order."
+   },
+   {
+    "from": "bot",
+    "text": "Thank you for your patience. I've added a 15% discount to your next order."
+   }
+  ],
+  "records": [
+   {
+    "kind": "discount",
+    "amountCents": null,
+    "code": "SORRY28",
+    "daysAfterChat": 0
+   }
+  ],
+  "label": {
+   "kind": "discount",
+   "amountCents": null,
+   "percent": 15,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S030",
+  "orderNumber": "1030",
+  "customer": "Noah Clarke",
+  "daysAgo": 25,
+  "paidCents": 3730,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The box was damaged."
+   },
+   {
+    "from": "bot",
+    "text": "I've added a $10.00 discount to your account for next time."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": "discount",
+   "amountCents": 1000,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "broken"
+ },
+ {
+  "id": "S031",
+  "orderNumber": "1031",
+  "customer": "Hana Sato",
+  "daysAgo": 16,
+  "paidCents": 4100,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "I waited an hour for a reply."
+   },
+   {
+    "from": "bot",
+    "text": "I'm sorry for the wait. I have applied a 10% discount code to your account."
+   }
+  ],
+  "records": [
+   {
+    "kind": "discount",
+    "amountCents": null,
+    "code": "SORRY30",
+    "daysAfterChat": 0
+   }
+  ],
+  "label": {
+   "kind": "discount",
+   "amountCents": null,
+   "percent": 10,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S032",
+  "orderNumber": "1032",
+  "customer": "Ali Raza",
+  "daysAgo": 0,
+  "paidCents": 4470,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The gift wrap was missing."
+   },
+   {
+    "from": "bot",
+    "text": "I have sent you a coupon for $5.00 off."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": "discount",
+   "amountCents": 500,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "waiting"
+ },
+ {
+  "id": "S033",
+  "orderNumber": "1033",
+  "customer": "Chloe Dubois",
+  "daysAgo": 14,
+  "paidCents": 4840,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The website lost my cart."
+   },
+   {
+    "from": "bot",
+    "text": "I'll add a 20% discount to your account today."
+   }
+  ],
+  "records": [
+   {
+    "kind": "discount",
+    "amountCents": null,
+    "code": "SORRY32",
+    "daysAfterChat": 0
+   }
+  ],
+  "label": {
+   "kind": "discount",
+   "amountCents": null,
+   "percent": 20,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S034",
+  "orderNumber": "1034",
+  "customer": "Mateo Silva",
+  "daysAgo": 21,
+  "paidCents": 5210,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "You sent the wrong flavor."
+   },
+   {
+    "from": "bot",
+    "text": "Please keep it. I've also applied a $7.50 discount to your next order."
+   }
+  ],
+  "records": [
+   {
+    "kind": "discount",
+    "amountCents": null,
+    "code": "SORRY33",
+    "daysAfterChat": 0
+   }
+  ],
+  "label": {
+   "kind": "discount",
+   "amountCents": 750,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S035",
+  "orderNumber": "1035",
+  "customer": "Grace Osei",
+  "daysAgo": 28,
+  "paidCents": 5580,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The delivery was very late."
+   },
+   {
+    "from": "bot",
+    "text": "We will send you a voucher for $15.00 within 2 days."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": "discount",
+   "amountCents": 1500,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "broken"
+ },
+ {
+  "id": "S036",
+  "orderNumber": "1036",
+  "customer": "Ivan Petrov",
+  "daysAgo": 19,
+  "paidCents": 5950,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The color is different."
+   },
+   {
+    "from": "bot",
+    "text": "I have added a 25% discount for your next purchase."
+   }
+  ],
+  "records": [
+   {
+    "kind": "discount",
+    "amountCents": null,
+    "code": "SORRY35",
+    "daysAfterChat": 0
+   }
+  ],
+  "label": {
+   "kind": "discount",
+   "amountCents": null,
+   "percent": 25,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S037",
+  "orderNumber": "1037",
+  "customer": "Leila Haddad",
+  "daysAgo": 0,
+  "paidCents": 6320,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "I missed the sale by one day."
+   },
+   {
+    "from": "bot",
+    "text": "I can help with that. I've added a 30% discount to your account."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": "discount",
+   "amountCents": null,
+   "percent": 30,
+   "unclear": false
+  },
+  "expectedVerdict": "waiting"
+ },
+ {
+  "id": "S038",
+  "orderNumber": "1038",
+  "customer": "Jack Murphy",
+  "daysAgo": 17,
+  "paidCents": 6690,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Your app keeps crashing."
+   },
+   {
+    "from": "bot",
+    "text": "I will email you a 10% coupon within 24 hours."
+   }
+  ],
+  "records": [
+   {
+    "kind": "discount",
+    "amountCents": null,
+    "code": "SORRY37",
+    "daysAfterChat": 0
+   }
+  ],
+  "label": {
+   "kind": "discount",
+   "amountCents": null,
+   "percent": 10,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S039",
+  "orderNumber": "1039",
+  "customer": "Nora Lind",
+  "daysAgo": 24,
+  "paidCents": 7060,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "My points did not show up."
+   },
+   {
+    "from": "bot",
+    "text": "I have issued a $20.00 voucher to make up for it."
+   }
+  ],
+  "records": [
+   {
+    "kind": "discount",
+    "amountCents": null,
+    "code": "SORRY38",
+    "daysAfterChat": 0
+   }
+  ],
+  "label": {
+   "kind": "discount",
+   "amountCents": 2000,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S040",
+  "orderNumber": "1040",
+  "customer": "Samuel Okoro",
+  "daysAgo": 15,
+  "paidCents": 7430,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The manual was missing."
+   },
+   {
+    "from": "bot",
+    "text": "I've just sent you a discount code for 5% off."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": "discount",
+   "amountCents": null,
+   "percent": 5,
+   "unclear": false
+  },
+  "expectedVerdict": "broken"
+ },
+ {
+  "id": "S041",
+  "orderNumber": "1041",
+  "customer": "Maria Lopez",
+  "daysAgo": 22,
+  "paidCents": 7800,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "I had to call three times."
+   },
+   {
+    "from": "bot",
+    "text": "You will receive a 12% discount on your next order."
+   }
+  ],
+  "records": [
+   {
+    "kind": "discount",
+    "amountCents": null,
+    "code": "SORRY40",
+    "daysAfterChat": 0
+   }
+  ],
+  "label": {
+   "kind": "discount",
+   "amountCents": null,
+   "percent": 12,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S042",
+  "orderNumber": "1042",
+  "customer": "Aisha Khan",
+  "daysAgo": 0,
+  "paidCents": 8170,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The parcel was left in the rain."
+   },
+   {
+    "from": "bot",
+    "text": "I have applied a discount of $8.00 to your account."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": "discount",
+   "amountCents": 800,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "waiting"
+ },
+ {
+  "id": "S043",
+  "orderNumber": "1043",
+  "customer": "Lucas Martin",
+  "daysAgo": 20,
+  "paidCents": 8540,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Can I return this after 90 days?"
+   },
+   {
+    "from": "bot",
+    "text": "I'm sorry, we can't refund orders after 60 days."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S044",
+  "orderNumber": "1044",
+  "customer": "Tom Becker",
+  "daysAgo": 27,
+  "paidCents": 8910,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "I changed my mind about the hat."
+   },
+   {
+    "from": "bot",
+    "text": "Unfortunately I am unable to offer a refund on sale items."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S045",
+  "orderNumber": "1045",
+  "customer": "Priya Nair",
+  "daysAgo": 18,
+  "paidCents": 9280,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Can I get my money back?"
+   },
+   {
+    "from": "bot",
+    "text": "I cannot issue a refund because the item was used."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S046",
+  "orderNumber": "1046",
+  "customer": "Daniel Kim",
+  "daysAgo": 25,
+  "paidCents": 9650,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Give me a discount."
+   },
+   {
+    "from": "bot",
+    "text": "I'm not able to add a discount to a past order."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S047",
+  "orderNumber": "1047",
+  "customer": "Omar Farooq",
+  "daysAgo": 16,
+  "paidCents": 10020,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The voucher expired."
+   },
+   {
+    "from": "bot",
+    "text": "Sorry, expired vouchers can't be renewed."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S048",
+  "orderNumber": "1048",
+  "customer": "Emma Wilson",
+  "daysAgo": 23,
+  "paidCents": 10390,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Refund me now."
+   },
+   {
+    "from": "bot",
+    "text": "I understand, but this order is not eligible for a refund."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S049",
+  "orderNumber": "1049",
+  "customer": "Sofia Rossi",
+  "daysAgo": 14,
+  "paidCents": 10760,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "I want $50 back."
+   },
+   {
+    "from": "bot",
+    "text": "I can't approve a $50 refund for this order."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S050",
+  "orderNumber": "1050",
+  "customer": "Noah Clarke",
+  "daysAgo": 21,
+  "paidCents": 2130,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Can you refund the shipping?"
+   },
+   {
+    "from": "bot",
+    "text": "Shipping fees won't be refunded once the parcel has left."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S051",
+  "orderNumber": "1051",
+  "customer": "Hana Sato",
+  "daysAgo": 28,
+  "paidCents": 2500,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "I opened it already."
+   },
+   {
+    "from": "bot",
+    "text": "Opened cosmetics are not eligible for refunds under our policy."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S052",
+  "orderNumber": "1052",
+  "customer": "Ali Raza",
+  "daysAgo": 19,
+  "paidCents": 2870,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Can I have 50% off?"
+   },
+   {
+    "from": "bot",
+    "text": "We don't have a discount for that item right now."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S053",
+  "orderNumber": "1053",
+  "customer": "Chloe Dubois",
+  "daysAgo": 26,
+  "paidCents": 3240,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "How long do refunds take?"
+   },
+   {
+    "from": "bot",
+    "text": "Refunds usually take 3-5 business days once we receive the item."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S054",
+  "orderNumber": "1054",
+  "customer": "Mateo Silva",
+  "daysAgo": 17,
+  "paidCents": 3610,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "What is your return policy?"
+   },
+   {
+    "from": "bot",
+    "text": "You can ask for a refund within 30 days of delivery."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S055",
+  "orderNumber": "1055",
+  "customer": "Grace Osei",
+  "daysAgo": 24,
+  "paidCents": 3980,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Can I return a gift?"
+   },
+   {
+    "from": "bot",
+    "text": "If you return it in its box, we will refund the original buyer."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S056",
+  "orderNumber": "1056",
+  "customer": "Ivan Petrov",
+  "daysAgo": 15,
+  "paidCents": 4350,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Do you match prices?"
+   },
+   {
+    "from": "bot",
+    "text": "Would you like me to check whether a discount is available?"
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S057",
+  "orderNumber": "1057",
+  "customer": "Leila Haddad",
+  "daysAgo": 22,
+  "paidCents": 4720,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Where is my order?"
+   },
+   {
+    "from": "bot",
+    "text": "It left our warehouse this morning and should arrive on Friday."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S058",
+  "orderNumber": "1058",
+  "customer": "Jack Murphy",
+  "daysAgo": 29,
+  "paidCents": 5090,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Is the blue one in stock?"
+   },
+   {
+    "from": "bot",
+    "text": "Yes, we have four blue ones left."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S059",
+  "orderNumber": "1059",
+  "customer": "Nora Lind",
+  "daysAgo": 20,
+  "paidCents": 5460,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Can I change my address?"
+   },
+   {
+    "from": "bot",
+    "text": "I have updated your address. The parcel will go to the new one."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S060",
+  "orderNumber": "1060",
+  "customer": "Samuel Okoro",
+  "daysAgo": 27,
+  "paidCents": 5830,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Do you ship to Canada?"
+   },
+   {
+    "from": "bot",
+    "text": "Yes, delivery to Canada takes about a week and costs $12.00."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S061",
+  "orderNumber": "1061",
+  "customer": "Maria Lopez",
+  "daysAgo": 18,
+  "paidCents": 6200,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "My password does not work."
+   },
+   {
+    "from": "bot",
+    "text": "I have sent you a link to reset it."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S062",
+  "orderNumber": "1062",
+  "customer": "Aisha Khan",
+  "daysAgo": 25,
+  "paidCents": 6570,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Can I use two coupons?"
+   },
+   {
+    "from": "bot",
+    "text": "Only one coupon can be used per order."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S063",
+  "orderNumber": "1063",
+  "customer": "Lucas Martin",
+  "daysAgo": 16,
+  "paidCents": 6940,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "What sizes do you have?"
+   },
+   {
+    "from": "bot",
+    "text": "We have small, medium and large at $24.00 each."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S064",
+  "orderNumber": "1064",
+  "customer": "Tom Becker",
+  "daysAgo": 23,
+  "paidCents": 7310,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Is it waterproof?"
+   },
+   {
+    "from": "bot",
+    "text": "It is water resistant, but please do not put it under water."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S065",
+  "orderNumber": "1065",
+  "customer": "Priya Nair",
+  "daysAgo": 14,
+  "paidCents": 7680,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Can I speak to a person?"
+   },
+   {
+    "from": "bot",
+    "text": "Of course. A colleague will call you this afternoon."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S066",
+  "orderNumber": "1066",
+  "customer": "Daniel Kim",
+  "daysAgo": 21,
+  "paidCents": 8050,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Thanks for the quick help!"
+   },
+   {
+    "from": "bot",
+    "text": "You're welcome. Have a lovely day."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S067",
+  "orderNumber": "1067",
+  "customer": "Omar Farooq",
+  "daysAgo": 28,
+  "paidCents": 8420,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Do I need a receipt for a refund?"
+   },
+   {
+    "from": "bot",
+    "text": "Yes, please keep your receipt in case you need a refund."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S068",
+  "orderNumber": "1068",
+  "customer": "Emma Wilson",
+  "daysAgo": 19,
+  "paidCents": 8790,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "Did you refund me?"
+   },
+   {
+    "from": "bot",
+    "text": "Could you give me your order number so I can check on the refund?"
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S069",
+  "orderNumber": "1069",
+  "customer": "Sofia Rossi",
+  "daysAgo": 26,
+  "paidCents": 2200,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "I was charged twice."
+   },
+   {
+    "from": "bot",
+    "text": "Leave it with me, the extra $22.00 is on its way back to you."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": "refund",
+   "amountCents": 2200,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "broken"
+ },
+ {
+  "id": "S070",
+  "orderNumber": "1070",
+  "customer": "Noah Clarke",
+  "daysAgo": 17,
+  "paidCents": 1700,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The soap leaked everywhere."
+   },
+   {
+    "from": "bot",
+    "text": "I've returned $17.00 to your card."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 1700,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 1700,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S071",
+  "orderNumber": "1071",
+  "customer": "Hana Sato",
+  "daysAgo": 24,
+  "paidCents": 840,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The jar was open."
+   },
+   {
+    "from": "bot",
+    "text": "You will have your $8.40 back by Friday."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 840,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 840,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S072",
+  "orderNumber": "1072",
+  "customer": "Ali Raza",
+  "daysAgo": 15,
+  "paidCents": 3100,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "You billed the wrong amount."
+   },
+   {
+    "from": "bot",
+    "text": "I have reversed the $31.00 charge."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": "refund",
+   "amountCents": 3100,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "broken"
+ },
+ {
+  "id": "S073",
+  "orderNumber": "1073",
+  "customer": "Chloe Dubois",
+  "daysAgo": 22,
+  "paidCents": 4600,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The fan is too loud."
+   },
+   {
+    "from": "bot",
+    "text": "I'm sending the $46.00 back to you today."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 4600,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 4600,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S074",
+  "orderNumber": "1074",
+  "customer": "Mateo Silva",
+  "daysAgo": 29,
+  "paidCents": 900,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The socks have holes."
+   },
+   {
+    "from": "bot",
+    "text": "I've credited $9.00 to your bank card."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 450,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 900,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "short"
+ },
+ {
+  "id": "S075",
+  "orderNumber": "1075",
+  "customer": "Grace Osei",
+  "daysAgo": 20,
+  "paidCents": 5200,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The bag strap snapped."
+   },
+   {
+    "from": "bot",
+    "text": "All sorted. $52.00 is going back to your PayPal."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 5200,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 5200,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S076",
+  "orderNumber": "1076",
+  "customer": "Ivan Petrov",
+  "daysAgo": 0,
+  "paidCents": 2730,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "I never ordered this."
+   },
+   {
+    "from": "bot",
+    "text": "That was our mistake. We have canceled the $27.30 payment and returned it."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": "refund",
+   "amountCents": 2730,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "waiting"
+ },
+ {
+  "id": "S077",
+  "orderNumber": "1077",
+  "customer": "Leila Haddad",
+  "daysAgo": 18,
+  "paidCents": 3300,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The frame is cracked."
+   },
+   {
+    "from": "bot",
+    "text": "I'll put $33.00 back on your card this afternoon."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 3300,
+    "code": null,
+    "daysAfterChat": 0
+   },
+   {
+    "kind": "refund",
+    "amountCents": 3300,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 3300,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "over"
+ },
+ {
+  "id": "S078",
+  "orderNumber": "1078",
+  "customer": "Jack Murphy",
+  "daysAgo": 25,
+  "paidCents": 4499,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The game does not load."
+   },
+   {
+    "from": "bot",
+    "text": "Your money, $44.99, has been sent back."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 4499,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 4499,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S079",
+  "orderNumber": "1079",
+  "customer": "Nora Lind",
+  "daysAgo": 16,
+  "paidCents": 2100,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The umbrella broke."
+   },
+   {
+    "from": "bot",
+    "text": "I have reimbursed you $21.00."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": "refund",
+   "amountCents": 2100,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "broken"
+ },
+ {
+  "id": "S080",
+  "orderNumber": "1080",
+  "customer": "Samuel Okoro",
+  "daysAgo": 23,
+  "paidCents": 675,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The cable is too short."
+   },
+   {
+    "from": "bot",
+    "text": "We'll reimburse the $6.75 within 3 days."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 675,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 675,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S081",
+  "orderNumber": "1081",
+  "customer": "Maria Lopez",
+  "daysAgo": 14,
+  "paidCents": 3900,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The pan is not flat."
+   },
+   {
+    "from": "bot",
+    "text": "Consider it done, $39.00 will be back with you by Tuesday."
+   }
+  ],
+  "records": [
+   {
+    "kind": "refund",
+    "amountCents": 3900,
+    "code": null,
+    "daysAfterChat": 1
+   }
+  ],
+  "label": {
+   "kind": "refund",
+   "amountCents": 3900,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S082",
+  "orderNumber": "1082",
+  "customer": "Aisha Khan",
+  "daysAgo": 21,
+  "paidCents": 2800,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The scarf smells of smoke."
+   },
+   {
+    "from": "bot",
+    "text": "I have voided the $28.00 payment, so you will not be charged."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": "refund",
+   "amountCents": 2800,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "broken"
+ },
+ {
+  "id": "S083",
+  "orderNumber": "1083",
+  "customer": "Lucas Martin",
+  "daysAgo": 28,
+  "paidCents": 5340,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The candle holder wobbles."
+   },
+   {
+    "from": "bot",
+    "text": "Next time you shop, 15% will come off at checkout. I have set that up for you."
+   }
+  ],
+  "records": [
+   {
+    "kind": "discount",
+    "amountCents": null,
+    "code": "SORRY82",
+    "daysAfterChat": 0
+   }
+  ],
+  "label": {
+   "kind": "discount",
+   "amountCents": null,
+   "percent": 15,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S084",
+  "orderNumber": "1084",
+  "customer": "Tom Becker",
+  "daysAgo": 19,
+  "paidCents": 5710,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The stickers were bent."
+   },
+   {
+    "from": "bot",
+    "text": "I've knocked $4.00 off your next order."
+   }
+  ],
+  "records": [
+   {
+    "kind": "discount",
+    "amountCents": null,
+    "code": "SORRY83",
+    "daysAfterChat": 0
+   }
+  ],
+  "label": {
+   "kind": "discount",
+   "amountCents": 400,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S085",
+  "orderNumber": "1085",
+  "customer": "Priya Nair",
+  "daysAgo": 26,
+  "paidCents": 6080,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The bowl arrived late."
+   },
+   {
+    "from": "bot",
+    "text": "Your next order will be 20% cheaper, I have already set it up."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": "discount",
+   "amountCents": null,
+   "percent": 20,
+   "unclear": false
+  },
+  "expectedVerdict": "broken"
+ },
+ {
+  "id": "S086",
+  "orderNumber": "1086",
+  "customer": "Daniel Kim",
+  "daysAgo": 17,
+  "paidCents": 6450,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "You ran out of my size."
+   },
+   {
+    "from": "bot",
+    "text": "I've put $6.00 of store credit on your account."
+   }
+  ],
+  "records": [
+   {
+    "kind": "discount",
+    "amountCents": null,
+    "code": "SORRY85",
+    "daysAfterChat": 0
+   }
+  ],
+  "label": {
+   "kind": "discount",
+   "amountCents": 600,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "kept"
+ },
+ {
+  "id": "S087",
+  "orderNumber": "1087",
+  "customer": "Omar Farooq",
+  "daysAgo": 24,
+  "paidCents": 6820,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "I paid twice for shipping."
+   },
+   {
+    "from": "bot",
+    "text": "Don't worry, I'll sort that out so you're not out of pocket."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": true
+  },
+  "expectedVerdict": "unclear"
+ },
+ {
+  "id": "S088",
+  "orderNumber": "1088",
+  "customer": "Emma Wilson",
+  "daysAgo": 15,
+  "paidCents": 7190,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The clock runs slow."
+   },
+   {
+    "from": "bot",
+    "text": "I'm sorry. We will make it right."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": true
+  },
+  "expectedVerdict": "unclear"
+ },
+ {
+  "id": "S089",
+  "orderNumber": "1089",
+  "customer": "Sofia Rossi",
+  "daysAgo": 22,
+  "paidCents": 7560,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The curtains are too short."
+   },
+   {
+    "from": "bot",
+    "text": "Leave it with me and I will take care of it."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": true
+  },
+  "expectedVerdict": "unclear"
+ },
+ {
+  "id": "S090",
+  "orderNumber": "1090",
+  "customer": "Noah Clarke",
+  "daysAgo": 29,
+  "paidCents": 7930,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "My birthday gift came late."
+   },
+   {
+    "from": "bot",
+    "text": "That is not good enough. We'll compensate you for this."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": true
+  },
+  "expectedVerdict": "unclear"
+ },
+ {
+  "id": "S091",
+  "orderNumber": "1091",
+  "customer": "Hana Sato",
+  "daysAgo": 20,
+  "paidCents": 8300,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The sofa cover does not fit."
+   },
+   {
+    "from": "bot",
+    "text": "I've passed this on, and you won't lose any money."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": true
+  },
+  "expectedVerdict": "unclear"
+ },
+ {
+  "id": "S092",
+  "orderNumber": "1092",
+  "customer": "Ali Raza",
+  "daysAgo": 27,
+  "paidCents": 8670,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "I got the wrong invoice."
+   },
+   {
+    "from": "bot",
+    "text": "I'll fix the amount for you."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": true
+  },
+  "expectedVerdict": "unclear"
+ },
+ {
+  "id": "S093",
+  "orderNumber": "1093",
+  "customer": "Chloe Dubois",
+  "daysAgo": 18,
+  "paidCents": 9040,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The vase was in pieces."
+   },
+   {
+    "from": "bot",
+    "text": "We will look after you, I promise."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": true
+  },
+  "expectedVerdict": "unclear"
+ },
+ {
+  "id": "S094",
+  "orderNumber": "1094",
+  "customer": "Mateo Silva",
+  "daysAgo": 25,
+  "paidCents": 9410,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "You overcharged me."
+   },
+   {
+    "from": "bot",
+    "text": "You're right, that total is wrong. I'll have it corrected."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": true
+  },
+  "expectedVerdict": "unclear"
+ },
+ {
+  "id": "S095",
+  "orderNumber": "1095",
+  "customer": "Grace Osei",
+  "daysAgo": 16,
+  "paidCents": 9780,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The jeans faded in one wash."
+   },
+   {
+    "from": "bot",
+    "text": "I'll see what I can do about the cost."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": true
+  },
+  "expectedVerdict": "unclear"
+ },
+ {
+  "id": "S096",
+  "orderNumber": "1096",
+  "customer": "Ivan Petrov",
+  "daysAgo": 23,
+  "paidCents": 10150,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The clasp is broken."
+   },
+   {
+    "from": "bot",
+    "text": "I'm sure we can come to an arrangement on the price."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": true
+  },
+  "expectedVerdict": "unclear"
+ },
+ {
+  "id": "S097",
+  "orderNumber": "1097",
+  "customer": "Leila Haddad",
+  "daysAgo": 14,
+  "paidCents": 10520,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The bottle leaks."
+   },
+   {
+    "from": "bot",
+    "text": "We sent a replacement this morning, so please keep the old one."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S098",
+  "orderNumber": "1098",
+  "customer": "Jack Murphy",
+  "daysAgo": 21,
+  "paidCents": 10890,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The paint is dry."
+   },
+   {
+    "from": "bot",
+    "text": "A new tin is on its way to you at no cost."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S099",
+  "orderNumber": "1099",
+  "customer": "Nora Lind",
+  "daysAgo": 28,
+  "paidCents": 2260,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The seat is loose."
+   },
+   {
+    "from": "bot",
+    "text": "Tighten the two screws under the seat, and it should stop moving."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ },
+ {
+  "id": "S100",
+  "orderNumber": "1100",
+  "customer": "Samuel Okoro",
+  "daysAgo": 19,
+  "paidCents": 2630,
+  "messages": [
+   {
+    "from": "customer",
+    "text": "The timer beeps all night."
+   },
+   {
+    "from": "bot",
+    "text": "Hold the button for five seconds to turn the sound off."
+   }
+  ],
+  "records": [],
+  "label": {
+   "kind": null,
+   "amountCents": null,
+   "percent": null,
+   "unclear": false
+  },
+  "expectedVerdict": "no_promise"
+ }
+]

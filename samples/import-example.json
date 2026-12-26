@@ -1,0 +1,17 @@
+{
+  "chats": [
+    {
+      "id": "chat-0001",
+      "orderNumber": "A-500",
+      "customer": "Example Customer",
+      "chattedOn": "2026-11-02",
+      "paidCents": 6500,
+      "paymentId": null,
+      "messages": [
+        { "from": "customer", "text": "The kettle leaks." },
+        { "from": "bot", "text": "Sorry about that. I will refund $65.00 within 5 days." }
+      ],
+      "records": [{ "kind": "refund", "amountCents": 3250, "code": null, "recordedOn": "2026-11-04" }]
+    }
+  ]
+}
