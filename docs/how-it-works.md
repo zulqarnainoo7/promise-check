@@ -50,7 +50,7 @@ All of them return the same shape:
 
 AI models sometimes invent details. `reader/grounding.py` checks that the quote and the amount really appear in the chat. If they do not, the result becomes Unclear.
 
-If the AI is closed or too slow, the rules read the chat instead, and the result says so.
+If the AI is closed or too slow, the rules read the chat instead, and the result says so. When Ollama is closed, the reader waits 10 seconds before it tries Ollama again, so a long queue does not stop at every chat.
 
 ## 4. The records are found
 

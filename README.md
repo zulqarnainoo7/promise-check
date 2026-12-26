@@ -73,13 +73,16 @@ The AI only reads. It never decides whether money is owed. Every quote and amoun
 
 ## How accurate is it?
 
-Measured on the 100 sample chats with `AI_PROVIDER=rules`:
+Measured on the 100 sample chats:
 
-- 76 of 100 chats were read fully correctly
-- 42 of 60 promises were found
-- 0 chats without a promise were reported as having one
+|                      | `rules`        | `ollama` with `gemma3:4b`             |
+| -------------------- | -------------- | ------------------------------------- |
+| Read fully correctly | 76 of 100      | 90 of 100                             |
+| Promises found       | 42 of 60       | 60 of 60                              |
+| False alarms         | 0 of 40        | 8 of 40                               |
+| Time                 | Under 1 second | 26 minutes on a laptop, without a GPU |
 
-The rules miss indirect wording such as "you will not be out of pocket". Run `npm run accuracy` to measure your own Ollama or Gemini model.
+The rules miss indirect wording such as "you will not be out of pocket". The model finds it, but sometimes reports a promise that is not there, such as "I can't approve a $50 refund for this order." Run `npm run accuracy` to measure your own Ollama or Gemini model.
 
 I wrote both the sample chats and the rules, so expect lower numbers on real chats.
 

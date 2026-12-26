@@ -1,9 +1,11 @@
 import asyncio
 import json
+from types import SimpleNamespace
 
 import httpx
 import pytest
 
+from reader import service as service_module
 from reader.service import ReaderService
 from reader.settings import Settings
 
@@ -106,6 +108,36 @@ def test_rules_take_over_when_ollama_is_closed():
         raise httpx.ConnectError("refused")
 
     assert "Is it open?" in run("ollama", handler).note
+
+
+def test_a_closed_ollama_is_not_tried_again_for_every_chat(monkeypatch):
+    now = 1000.0
+    monkeypatch.setattr(service_module, "time", SimpleNamespace(monotonic=lambda: now))
+    attempts = 0
+    is_open = False
+
+    def handler(request):
+        nonlocal attempts
+        attempts += 1
+        if not is_open:
+            raise httpx.ConnectError("refused")
+        return ollama(ANSWER)
+
+    async def go():
+        nonlocal now, is_open
+        settings = Settings(_env_file=None, ai_provider="ollama", ollama_model="test")
+        async with httpx.AsyncClient(transport=httpx.MockTransport(handler)) as client:
+            service = ReaderService(settings, client)
+            closed = [await service.read(CHAT), await service.read(CHAT)]
+            assert attempts == 1
+            assert all(result.used_backup and "Is it open?" in result.note for result in closed)
+
+            is_open = True
+            now += service_module.RETRY_AFTER_SECONDS
+            assert (await service.read(CHAT)).read_by == "ollama"
+            assert attempts == 2
+
+    asyncio.run(go())
 
 
 def test_a_missing_key_is_explained():

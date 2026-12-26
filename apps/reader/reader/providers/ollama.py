@@ -1,7 +1,7 @@
 import httpx
 
 from ..models import Health, Reading
-from .base import ProviderError
+from .base import ProviderError, UnreachableError
 from .prompt import INSTRUCTIONS, SCHEMA, build_prompt, parse_answer
 
 
@@ -33,6 +33,8 @@ class OllamaProvider:
             )
         except httpx.TimeoutException as error:
             raise ProviderError("Ollama took too long. Try a smaller model.") from error
+        except httpx.ConnectError as error:
+            raise UnreachableError("Ollama is not answering. Is it open?") from error
         except httpx.HTTPError as error:
             raise ProviderError("Ollama is not answering. Is it open?") from error
 
